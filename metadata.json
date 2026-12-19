@@ -1,0 +1,6 @@
+{
+  "name": "Kestrel Search",
+  "description": "A full-stack search engine built from scratch with a custom inverted index, Porter stemmer, boolean query parser, BM25 and PageRank ranking, spell checker, and web crawler.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
